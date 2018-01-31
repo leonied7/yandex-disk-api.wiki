@@ -1,2 +1,2 @@
 Welcome to the yandex-disk-api wiki!
-[test](../README.md)
+[test](../blob/master/README.md)
