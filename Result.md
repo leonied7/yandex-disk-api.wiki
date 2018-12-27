@@ -9,11 +9,11 @@ $result = $yandexDisk->getLastResult();
 ```
 ### Методы
 * `isSuccess(void):bool` - Проверка успешности запроса 
-* `getResponse(void):\Leonied7\Yandex\Disk\Curl\Response` - Возвращает ответ [\Leonied7\Yandex\Disk\Curl\Response](#curlResponse)
+* `getResponse(void):\Leonied7\Yandex\Disk\Curl\Response` - Возвращает ответ
 * `getResponseCode(void):string` - код ответа от Яндекс.Диска
 * `getResponseType(void):string` - формат ответа от Яндекс.Диска
 * `getResult(void):mixed` - результат пропущеный через заранее установленный декоратор через `setDecorator`
 * `getActualResult(void):mixed` - результат ответа от Яндекс.Диска
 * `setDecorator(\Leonied7\Yandex\Disk\Model\Decorator)` - установка декоратора
-* `getDecorator(void):\Leonied7\Yandex\Disk\Model\Decorator` - получение установленного декоратора
+* `getDecorator(void):\Leonied7\Yandex\Disk\Model\Decorator` - получение установленного декоратора [\Leonied7\Yandex\Disk\Model\Decorator](https://github.com/leonied7/yandex-disk-api/wiki/Decorator-Model)
 * `getDecorateResult(\Leonied7\Yandex\Disk\Model\Decorator):mixed` - разовое декорирование результата через переданный декоратор
